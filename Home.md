@@ -1,1 +1,1 @@
-* [brew install Error opening archive](#https://zhuanlan.zhihu.com/p/383707713)
+* [brew install Error opening archive](https://zhuanlan.zhihu.com/p/383707713)
